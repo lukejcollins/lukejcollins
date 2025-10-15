@@ -4,7 +4,7 @@ I'm a passionate and creative developer with a keen interest in observability an
 
 🌱 **Currently Learning:** Azure
 
-🔭 **Working on:** My personal site with CI/CD powered by Azure DevOps/Pipelines
+🔭 **Working on:** My personal site with CI/CD powered by Github
 
 💡 **Interests:** Observability, Homelabbing, AI
 
@@ -12,8 +12,9 @@ I'm a passionate and creative developer with a keen interest in observability an
 
 ## ⚡ Technologies & Tools
 
+![AWS](https://img.shields.io/badge/-AWS-black?style=flat-square)
+![Azure](https://img.shields.io/badge/-Azure-black?style=flat-square)
 ![Python](https://img.shields.io/badge/-Python-black?style=flat-square&logo=Python)
-![AWS](https://img.shields.io/badge/-AWS-black?style=flat-square&logo=amazonwebservices)
 ![Django](https://img.shields.io/badge/-Django-black?style=flat-square&logo=django)
 ![Docker](https://img.shields.io/badge/-Docker-black?style=flat-square&logo=Docker)
 ![Linux](https://img.shields.io/badge/-Linux-black?style=flat-square&logo=Linux)
@@ -28,5 +29,6 @@ I'm a passionate and creative developer with a keen interest in observability an
 - **AWS Solutions Architect Professional** - [See Credential](https://www.credly.com/badges/6b251816-89ab-4b48-aa66-3c2debc47b32/public_url)
 - **AWS Certified Developer Associate** - [See Credential](https://www.credly.com/badges/6a0580b0-bb06-45fd-b60f-f831a75fa24c/public_url)
 - **AWS SysOps Administrator Associate** - [See Credential](https://www.credly.com/badges/604c2a30-8ea2-4327-8eb0-1b2a888793f6/public_url)
+- **Azure Admnistrator Associate** - [See Credential](https://learn.microsoft.com/en-us/users/lukecollins-6396/credentials/54a21844c21a86e4?ref=https%3A%2F%2Fwww.linkedin.com%2F)
 
 ⭐️ From [lukejcollins](https://github.com/lukejcollins)
