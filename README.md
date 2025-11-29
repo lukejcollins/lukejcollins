@@ -2,9 +2,9 @@
 
 I'm a passionate and creative developer with a keen interest in observability and resilience. I'm driven to solve complex problems and constantly seeking ways to innovate and enhance processes.
 
-🌱 **Currently Learning:** Azure
+🌱 **Currently Learning:** Vercel & Grafana
 
-🔭 **Working on:** My personal site with CI/CD powered by Github
+🔭 **Working on:** My personal site
 
 💡 **Interests:** Observability, Homelabbing, AI
 
@@ -19,10 +19,6 @@ I'm a passionate and creative developer with a keen interest in observability an
 ![Docker](https://img.shields.io/badge/-Docker-black?style=flat-square&logo=Docker)
 ![Linux](https://img.shields.io/badge/-Linux-black?style=flat-square&logo=Linux)
 ![Terraform](https://img.shields.io/badge/-Terraform-black?style=flat-square&logo=Terraform)
-
-## 📊 GitHub Stats
-
-![Luke's Github stats](https://github-readme-stats.vercel.app/api?username=lukejcollins&show_icons=true&theme=radical)
 
 ## 🏆 Achievements
 
