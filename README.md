@@ -100,9 +100,21 @@ status: "Always evolving"
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=lukejcollins&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lukejcollins&theme=github_dark" alt="GitHub statistics" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lukejcollins&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lukejcollins&theme=github_dark" alt="Top languages by repos" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=lukejcollins&theme=github-dark&hide_border=true" alt="GitHub streak" />
+
+</div>
+
+### Additional Stats
+
+<div align="center">
+
+![Profile views](https://komarev.com/ghpvc/?username=lukejcollins&color=0e75b6&style=flat-square)
+![GitHub followers](https://img.shields.io/github/followers/lukejcollins?style=flat-square&color=0e75b6)
+![GitHub stars](https://img.shields.io/github/stars/lukejcollins?style=flat-square&color=0e75b6)
 
 </div>
 
